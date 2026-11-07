@@ -53,11 +53,14 @@ https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZg4KT2UPZxfYLjPvOi3BCv8UxFpiuDVr9eg&s" group-title="⬬ Nacionales 🇲🇽", Canal 14 | CDMX
 https://s5.mexside.net:1936/canal14/canal14/chunklist.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a0/Televisi%C3%B3n_Mexiquense_%28c._2020%29.png" group-title="⬬ Nacionales 🇲🇽", Mexiquense | EDO MEX
-https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="⬬ Nacionales 🇲🇽", Canal 22 | CDMX
+https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.capital21.cdmx.gob.mx/favicon1.png" group-title="⬬ Nacionales 🇲🇽", Capital 21 | CDMX
 https://video.cdmx.gob.mx/redes/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a0/Televisi%C3%B3n_Mexiquense_%28c._2020%29.png" group-title="⬬ Nacionales 🇲🇽", Mexiquense | EDO MEX
+https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/chunklist.m3u8
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/51/2/multimedios-canal-seis-logo-png_seeklogo-517015.png" group-title="⬬ Nacionales 🇲🇽", Multimedios 6
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=6405 
