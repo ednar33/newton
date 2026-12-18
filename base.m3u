@@ -405,6 +405,21 @@ https://la18hd.su/vivo/canales.php?stream=telemundo
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Deportes", Universo
 https://streamxhd.com/live1.php?stream=universo
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Deportes", ESPN 🇦🇷
+https://streamxhd.com/live1.php?stream=espn
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Deportes", ESPN 2 🇦🇷
+https://streamxhd.com/live1.php?stream=espn2
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Deportes", ESPN 3 🇦🇷
+https://streamxhd.com/live1.php?stream=espn3
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Deportes", ESPN 4 🇦🇷
+https://streamxhd.com/live1.php?stream=espn4
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Deportes", ESPN 5 🇦🇷
+https://streamxhd.com/live1.php?stream=espn5
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Deportes", ESPN 6 🇦🇷
+https://streamxhd.com/live1.php?stream=espn6
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Deportes", ESPN 7 🇦🇷
+https://streamxhd.com/live1.php?stream=espn7
+
 
 #EXTINF:-1 tvg-id="1431" tvg-logo="https://i.imgur.com/UvlmJRi.jpeg" group-title="Deportes",DSports 🇦🇷
 #EXTVLCOPT:http-user-agent=AivAndroidPlayer/1.0 (AndroidDevice)
