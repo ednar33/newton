@@ -387,20 +387,19 @@ https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd
 
 #EXTINF:-1 tvg-chno="65" tvg-id="TUDNUHDUS." tvg-name="TUDN UHD US" tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Deportes",TUDN USA
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TUDN%20UHD%20US&code=&user=streamsports99&plan=vip
-#EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=TUDN%20UHD%20US&code=&user=streamsports99&plan=vip
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TUDN%20UHD%20US&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=TUDN%20UHD%20US&code=&user=cdnlivetv&plan=free
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ce10/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZTEwOjE3OTM5ODI0NzQyMzg6Y2RubGl2ZXR2LnR2OjUzOTZiNzE4NzlmOWNkMzcuZTRhYTQ5MDIyY2Y0NDA3YWUwMjFlOWQwMWRiNzllNDI2ZDgyYmU3NWZjNTFkZGMyMDdkZGZjMjY1MDRlODgwMA|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ce10/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZTEwOjE3OTc2Mzk0MzA1NDI6Y2RubGl2ZXR2LnR2OjkzZmFiMzlhYjc3MzQwN2YuYWNmNDc0YmU1ZjBjMzY2MTU5ZDRiMzBiYmMxNzA5YWYyN2IxNjllNmI2NjY1MzI5YjVhY2M2NTQ5YTliMWU1OA|x-forwarded-for:109.236.88.82
 
 
-
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Deportes", TUDN MEX
-https://la18hd.su/vivo/canal.php?stream=tudn
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Deportes", TUDN MX
+https://streamtp-golden1.click/global1.php?stream=tudnmx
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Deportes", TUDN USA
 https://streamtp-golden1.click/global1.php?stream=tudn_usa
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Deportes", VIX (Eventos)
 https://streamxhd.com/live1.php?stream=vix1
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Deportes", Unimas
 https://la18hd.su/vivo/canales.php?stream=unimas
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Deportes", Universo
