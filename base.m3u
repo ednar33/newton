@@ -84,13 +84,13 @@ https://5ca9af4645e15.streamlock.net/rtv/videortv/chunklist_w1862368642.m3u8
 https://5f1af61612fb5.streamlock.net:443/tv4/videotv4/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.tvcuatro.com/images/deportes-02.png" group-title="⬬ Nacionales 🇲🇽", 4.2 | Guanajuato
-https://5ca3e84a76d30.streamlock.net:443/tv42gto/videotv42gto/playlist.m3u8
+https://5ca3e84a76d30.streamlock.net/tv42gto/videotv42gto/playlist.m3u8?wowzatokenendtime=1798145360&wowzatokenhash=RakhbEd3bGMQaJ7N9tyDqTowkgNGp82w5Fi81XKkUxg=
 
 #EXTINF:-1 tvg-logo="https://www.tvcuatro.com/images/deportes-02.png" group-title="⬬ Nacionales 🇲🇽", 4.3 | Guanajuato
-https://5ca3e84a76d30.streamlock.net/tv43gto/smil:tv43gto.smil/playlist.m3u8
+https://5ca3e84a76d30.streamlock.net/tv43gto/smil:tv43gto.smil/chunklist_w352024436_b3128000_sleng_tkd293emF0b2tlbmVuZHRpbWU9MTc5ODE0NTg2NSZ3b3d6YXRva2VuaGFzaD12YWI1Q0YtNUpxVHNDakpLOW5HZVJ6YlViRjJtQWpibXY2amJEMDNGMEN3PQ==.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.tvcuatro.com/images/deportes-02.png" group-title="⬬ Nacionales 🇲🇽", 4.4 | Guanajuato
-https://5ca3e84a76d30.streamlock.net/tv44gto/smil:tv44gto.smil/playlist.m3u8
+https://5ca3e84a76d30.streamlock.net/tv44gto/smil:tv44gto.smil/chunklist_w2067072430_b978000_sleng_tkd293emF0b2tlbmVuZHRpbWU9MTc5ODE0NjAwNyZ3b3d6YXRva2VuaGFzaD15UkUyTlFtekZ4c1EyVjgyQUdpUGItX2x6cDA1VU54WVhxQ1hrZjZkNnRJPQ==.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Logo_Tv_UNAM.png" group-title="⬬ Nacionales 🇲🇽", TV UNAM
 https://5e50264bd6766.streamlock.net/tvunam/videotvunam/chunklist_w869437634_DVR.m3u8
