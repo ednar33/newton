@@ -84,7 +84,7 @@ https://5ca9af4645e15.streamlock.net/rtv/videortv/chunklist_w1862368642.m3u8
 https://5f1af61612fb5.streamlock.net:443/tv4/videotv4/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.tvcuatro.com/images/deportes-02.png" group-title="⬬ Nacionales 🇲🇽", 4.2 | Guanajuato
-https://5ca3e84a76d30.streamlock.net/tv42gto/videotv42gto/playlist.m3u8
+https://5ca3e84a76d30.streamlock.net:443/tv42gto/videotv42gto/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.tvcuatro.com/images/deportes-02.png" group-title="⬬ Nacionales 🇲🇽", 4.3 | Guanajuato
 https://5ca3e84a76d30.streamlock.net/tv43gto/smil:tv43gto.smil/playlist.m3u8
