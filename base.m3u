@@ -40,6 +40,7 @@ https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/skz7pg
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1d/Logo_Imagen_Televisi%C3%B3n_2016.png" group-title="⬬ Nacionales 🇲🇽", Imagen TV (-1 h)
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=6149
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15466
 
 #EXTINF:-1 tvg-logo="https://onceninasyninos.tv/wp-content/uploads/2019/01/Banner-logo-canal-once-e1523045891245.png" group-title="⬬ Nacionales 🇲🇽", Canal Once
 https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8
@@ -162,7 +163,10 @@ https://live-ilce.ovp-vivaro.digital/ovp-origin-abr/ngrp:6359ef999f3fb_all/.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Variedades", Enlace (Cristiano)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Variedades", Gracia TV
+https://v4.tustreaming.cl/graciatv/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Variedades", Enlace Plus
 https://livecdnusa.enlace.plus/enlace/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Variedades", América TV (EU)
@@ -260,18 +264,11 @@ https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Variedades", TV Marti - Cuba
 https://ocb-ingest.akamaized.net/hls/live/2037032/tvmc01/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Telemundo FHD MX" tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Variedades",Telemundo FHD MX
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
-https://cdnlivetv.tv/secure/api/v1/6a288d2f81d8192bb76cf029/playlist.m3u8?token=NmEyODhkMmY4MWQ4MTkyYmI3NmNmMDI5OjE3ODQ0Mzc2NzAwNjk6Y2RubGl2ZXR2LnR2OmFjZjQ2NDRhMmE5YmU4MTEuNWI4YjlmNjBhMGM2MTQ1MmQ4YTE4NTFkMzEwOWUzMGIxYjJlMzE1YTFjNmNmNWU1YmMwZDY0MjE2MjYyNjk4Nw
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Variedades", Telemundo Internacional
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/54.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Variedades", Telemundo Puerto Rico
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
-
-#EXTINF:-1 tvg-name="Nbc Universo FHD LAM" tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Variedades",Nbc Universo FHD LAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
-https://cdnlivetv.tv/secure/api/v1/6a288d2e81d8192bb76ce819/playlist.m3u8?token=NmEyODhkMmU4MWQ4MTkyYmI3NmNlODE5OjE3ODQ0Mzc2NjYwNzE6Y2RubGl2ZXR2LnR2OjNkNDI0MjllZjVmYTc4ODQuOGI0MzAzMDY1Nzc5Mjk2N2QxOWNiNDQ2ZTc2NGVlZWI5NzBkM2YxZTI2YWM1NDgwMTRjYThkOWY3NDhmNGRjMQ
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Variedades", TeleNovelas
 https://televisa-televisa-1-it.samsung.wurl.tv/playlist.m3u8
@@ -300,17 +297,12 @@ https://ventdelnord.tv:8080/mola/directe.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Variedades", Star Hitz
 https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist/cze/live_hq.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Variedades", Univision
+http://209.14.108.65:8000/play/a08z/index.m3u8
 
-#EXTINF:-1 tvg-name="Nbc Universo FHD LAM" tvg-logo="https://i.imgur.com/RZ8pIKe.png" group-title="Variedades", nbc Universo 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
-https://cdnlivetv.tv/secure/api/v1/6a288d2e81d8192bb76ce819/playlist.m3u8?token=NmEyODhkMmU4MWQ4MTkyYmI3NmNlODE5OjE3ODkwNjIxMDc2NjM6Y2RubGl2ZXR2LnR2OjBkZTNlNWUzOTM1MjZjMmEuMTdmOWE4NDRlMTlhYzFkNWI0ZjRmM2JlMTFkZDVmNmZhZTkxMDExMGVlOGJkNmI5NTYyZWZjYjJkYTBlNGU4Mg
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Variedades", Xataka TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15063
 
-#EXTINF:-1 tvg-chno="115" tvg-id="UnivisionCA." tvg-name="Univision CA" tvg-logo="" group-title="Variedades",Univision CA
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Univision%20CA&code=&user=streamsports99&plan=vip
-#EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Univision%20CA&code=&user=streamsports99&plan=vip
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ec02/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlYzAyOjE3OTM5ODI0OTUwNzE6Y2RubGl2ZXR2LnR2OjU0N2VkZTk1MzMwOWIyNTkuMjcyMzFhNjIzYjc4NTQzZDQ3NzFkYmFlYmVhYWZiMzE4ZTg2ZGQ5NDRlNzgyNzlmNjFlNjNlN2EzMmU3ZTU2OQ|x-forwarded-for:109.236.88.82
 
 
 
@@ -524,6 +516,9 @@ https://amg00658-amg00658c60-canelatv-international-5442.playouts.now.amagi.tv/p
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Niños", Baby Shark 
 https://newidco-babysharktv-1-eu.rakuten.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Niños", Clan TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15620
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="Niños", Dios TeVe Kids
 https://s.emisoras.tv:8081/diostevekids/index.m3u8
